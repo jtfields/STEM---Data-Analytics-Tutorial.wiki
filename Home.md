@@ -14,3 +14,7 @@ https://colab.research.google.com/drive/1jmf--dJeEbJzrcK_lxo2tdMLhmxROg4G?usp=sh
 https://colab.research.google.com/drive/1t3pFjVgACVFYIWV23ymcHj1aYsS5U7Dz?usp=sharing
 
 [netflix_titles.csv](https://github.com/user-attachments/files/23428446/netflix_titles.csv)
+
+[Your Guide to Business Analytics.docx](https://github.com/user-attachments/files/23488039/Your.Guide.to.Business.Analytics.docx)
+
+
