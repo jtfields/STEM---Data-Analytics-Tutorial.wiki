@@ -1,5 +1,13 @@
 Welcome to the STEM---Data-Analytics-Tutorial wiki!
 
+**Documentation**
+
+[Your Guide to Business Analytics.docx](https://github.com/user-attachments/files/23488039/Your.Guide.to.Business.Analytics.docx)
+
+[Python.docx](https://github.com/user-attachments/files/23488084/Python.docx)
+
+**Workshop Options**
+
 1. Women's Soccer
 https://colab.research.google.com/drive/1be4sGDAY393SJ-udtj9VE-YiDyeQR3gD?usp=sharing
 
@@ -15,9 +23,5 @@ https://colab.research.google.com/drive/1t3pFjVgACVFYIWV23ymcHj1aYsS5U7Dz?usp=sh
 
 [netflix_titles.csv](https://github.com/user-attachments/files/23428446/netflix_titles.csv)
 
-**Documentation**
 
-[Your Guide to Business Analytics.docx](https://github.com/user-attachments/files/23488039/Your.Guide.to.Business.Analytics.docx)
-
-[Python.docx](https://github.com/user-attachments/files/23488084/Python.docx)
 
